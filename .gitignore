@@ -1,0 +1,14 @@
+.venv/
+vendor/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.pdf
+*.p7m
+*.p7s
+.pdf-password-*/
